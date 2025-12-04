@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonathan Amoako - Dynamic MC & Hypeman</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translate(0, 0px); }
+            50% { transform: translate(0, 15px); }
+            100% { transform: translate(0, -0px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-blue-700">Jonathan Amoako</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium">Services</a>
+                    <a href="#experience" class="text-gray-700 hover:text-blue-600 font-medium">Experience</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white py-2 px-4 shadow-lg">
+            <a href="#home" class="block py-2 text-gray-700 hover:text-blue-600">Home</a>
+            <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600">About</a>
+            <a href="#services" class="block py-2 text-gray-700 hover:text-blue-600">Services</a>
+            <a href="#experience" class="block py-2 text-gray-700 hover:text-blue-600">Experience</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-20 pb-16 md:pt-32 md:pb-24 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Jonathan Nana Kwame Amoako</h1>
+                    <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-yellow-300">The HypeMan With a Degree</h2>
+                    <p class="text-lg mb-8">The best and hottest Hypeman you can ever come across. I'm the life of the party.</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300">
+                            Book Now
+                        </a>
+                        <a href="#about" class="bg-transparent hover:bg-blue-800 text-white font-bold py-3 px-6 rounded-lg border-2 border-white transition duration-300">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl floating">
+                        <div class="w-full h-full bg-blue-300 flex items-center justify-center">
+                            <i class="fas fa-microphone-alt text-white text-6xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">About The Hypeman</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-lg">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Dynamic & Unpredictable</h3>
+                        <p class="text-gray-600 mb-4">I'm the most educated Hypeman who is dynamic and unpredictable. As a multi-talented engineer, I bring a unique blend of intelligence, creativity, and energy to every event.</p>
+                        <p class="text-gray-600">With 4 years of experience in the industry, I've mastered the art of crowd engagement and creating unforgettable experiences for all types of events.</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg text-center">
+                            <i class="fas fa-graduation-cap text-blue-600 text-3xl mb-2"></i>
+                            <h4 class="font-bold text-gray-800">Educated MC</h4>
+                            <p class="text-sm text-gray-600">Degree Holder</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center">
+                            <i class="fas fa-calendar-alt text-blue-600 text-3xl mb-2"></i>
+                            <h4 class="font-bold text-gray-800">4+ Years</h4>
+                            <p class="text-sm text-gray-600">Experience</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center">
+                            <i class="fas fa-microphone text-blue-600 text-3xl mb-2"></i>
+                            <h4 class="font-bold text-gray-800">Dynamic</h4>
+                            <p class="text-sm text-gray-600">Performance</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center">
+                            <i class="fas fa-users text-blue-600 text-3xl mb-2"></i>
+                            <h4 class="font-bold text-gray-800">Crowd</h4>
+                            <p class="text-sm text-gray-600">Engagement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">My Services</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-microphone text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Event Hosting</h3>
+                    <p class="text-gray-600">Professional MC services for all types of events, ensuring smooth flow and engaging experience for your guests.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-users text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Crowd Engagement</h3>
+                    <p class="text-gray-600">Master of audience interaction, creating energy and excitement that keeps everyone involved and entertained.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-compact-disc text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">DJ Support</h3>
+                    <p class="text-gray-600">Seamless collaboration with DJs to maintain energy levels and ensure perfect transitions throughout the event.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Event Experience</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-blue-50 p-6 rounded-lg text-center">
+                    <i class="fas fa-ring text-blue-600 text-3xl mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Wedding Parties</h3>
+                    <p class="text-gray-600">Making your special day even more memorable with perfect hosting.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg text-center">
+                    <i class="fas fa-glass-cheers text-blue-600 text-3xl mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Pubs & Clubs</h3>
+                    <p class="text-gray-600">Bringing energy and excitement to nightlife venues.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg text-center">
+                    <i class="fas fa-utensils text-blue-600 text-3xl mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Dinners & Awards</h3>
+                    <p class="text-gray-600">Professional hosting for formal events and ceremonies.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg text-center">
+                    <i class="fas fa-baby text-blue-600 text-3xl mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Naming Ceremonies</h3>
+                    <p class="text-gray-600">Adding joy and celebration to family occasions.</p>
+                </div>
+            </div>
+            <div class="mt-12 bg-gray-800 text-white p-8 rounded-lg">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-2/3 mb-6 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-4">Flexible Pricing</h3>
+                        <p class="text-gray-300">I offer competitive and flexible pricing options tailored to your specific event needs and budget. Contact me to discuss your requirements and get a personalized quote.</p>
+                    </div>
+                    <div class="md:w-1/3 text-center">
+                        <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-8 rounded-lg transition duration-300 inline-block">
+                            Get Quote
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-8">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt text-blue-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Phone</h4>
+                                <p class="text-gray-600">0553757028 / 0500081473</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-blue-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Email</h4>
+                                <p class="text-gray-600">maccasioangola2@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-user-tie text-blue-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Title</h4>
+                                <p class="text-gray-600">The HypeMan With a Degree</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Why Choose Me?</h3>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>4+ years of professional experience</li>
+                            <li>Educated and dynamic approach</li>
+                            <li>Multi-talented engineer with creative flair</li>
+                            <li>Flexible pricing for all budgets</li>
+                            <li>Unforgettable crowd engagement</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Send a Message</h3>
+                    <form id="contact-form">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 mb-2">Your Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 mb-2">Your Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="event" class="block text-gray-700 mb-2">Event Type</label>
+                            <select id="event" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                                <option value="">Select an event type</option>
+                                <option value="wedding">Wedding</option>
+                                <option value="pub">Pub/Club Event</option>
+                                <option value="dinner">Dinner & Awards</option>
+                                <option value="concert">Concert</option>
+                                <option value="naming">Naming Ceremony</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="block text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 w-full">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <h3 class="text-xl font-bold">Jonathan Amoako</h3>
+                    <p class="text-gray-400">The HypeMan With a Degree</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="tel:0553757028" class="text-gray-400 hover:text-white">
+                        <i class="fas fa-phone-alt"></i>
+                    </a>
+                    <a href="mailto:maccasioangola2@gmail.com" class="text-gray-400 hover:text-white">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-6 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Jonathan Nana Kwame Amoako. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if(!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const eventType = document.getElementById('event').value;
+            const message = document.getElementById('message').value;
+            
+            // In a real application, you would send this data to a server
+            // For this demo, we'll just show an alert
+            alert(`Thank you ${name}! Your message has been sent. Jonathan will contact you soon at ${email} regarding your ${eventType} event.`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
